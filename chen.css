@@ -1,0 +1,187 @@
+/* =====================
+   全局設定
+===================== */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f8;
+  color: #1f2937;
+}
+
+/* =====================
+   Header
+===================== */
+header {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 10px;
+  font-size: 36px;
+}
+
+header p {
+  font-size: 18px;
+  opacity: 0.95;
+}
+
+/* =====================
+   區塊共用
+===================== */
+section {
+  max-width: 1000px;
+  margin: 50px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* =====================
+   標題
+===================== */
+h2 {
+  margin-bottom: 20px;
+  border-left: 6px solid #4f46e5;
+  padding-left: 12px;
+  font-size: 24px;
+}
+
+.section-title {
+  margin-top: 30px;
+}
+
+/* =====================
+   About
+===================== */
+.about p {
+  line-height: 1.8;
+}
+
+/* =====================
+   技能區
+===================== */
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.skill {
+  background: #eef2ff;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* =====================
+   作品區（重點）
+===================== */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 圖片兩個一排 */
+  gap: 24px;
+}
+
+/* 單一作品卡片 */
+.project {
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+/* 圖片比例統一 */
+.project img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.project:hover img {
+  transform: scale(1.15);
+}
+
+/* 作品內容 */
+.project-content {
+  padding: 20px;
+}
+
+.project-content h3 {
+  margin: 0 0 10px;
+}
+
+.project-content p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #4b5563;
+}
+
+/* =====================
+   影片作品（自己一排）
+===================== */
+.video-project {
+  grid-column: 1 / -1; /* 橫跨整排 */
+}
+
+.video-project iframe,
+.video-project video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+}
+
+/* =====================
+   標籤
+===================== */
+.tags {
+  margin-top: 10px;
+}
+
+.tag {
+  display: inline-block;
+  background: #e0e7ff;
+  color: #3730a3;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  margin: 0 6px 6px 0;
+}
+
+/* =====================
+   聯絡方式
+===================== */
+.contact p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* =====================
+   Footer
+===================== */
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #6b7280;
+}
+
+/* =====================
+   RWD 手機版
+===================== */
+@media (max-width: 768px) {
+  .projects {
+    grid-template-columns: 1fr;
+  }
+}
